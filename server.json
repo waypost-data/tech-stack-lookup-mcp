@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.waypostdata/tech-stack-lookup",
+  "title": "Website Tech Stack Lookup (Waypost Data)",
+  "description": "What is a website built with? CMS, Shopify, hosting, analytics, ad pixels and 450+ technologies.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/waypost-data/tech-stack-lookup",
+  "repository": { "url": "https://github.com/waypost-data/tech-stack-lookup-mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.apify.com/?tools=waypost-data/tech-stack-lookup",
+      "headers": [
+        { "name": "Authorization", "description": "Bearer <your Apify API token>. Clients with OAuth can sign in to Apify instead.", "isRequired": false, "isSecret": true }
+      ]
+    }
+  ]
+}
